@@ -55,7 +55,7 @@ Telegram-бот для учёта списания продуктов в коф�
 ### 1. Клонирование репозитория
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/cafe-inventory-writeoff-bot.git
+git clone https://github.com/avakrilla/cafe-inventory-writeoff-bot.git
 cd cafe-inventory-writeoff-bot
 ```
 
@@ -150,4 +150,4 @@ python bot.py
 
 ## Лицензия
 
-Лицензию проекта необходимо выбрать перед его распространением и повторным использованием.
+Проект распространяется под лицензией [MIT](LICENSE).
